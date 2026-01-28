@@ -12,7 +12,7 @@ source "azure-arm" "packer" {
     dept = "Engineering"
     task = "Image deployment"
   }
-  client_id                         = "50ef6779-dfbe-47d9-9e92-cfd9cfd8c54b"
+  client_id                         = ""
   client_secret                     = "tCm8Q~XLpqLN-gAMAS2KFMGwzpzBDSAMiip2_c75"
   image_offer                       = "0001-com-ubuntu-server-jammy"
   image_publisher                   = "canonical"
